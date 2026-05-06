@@ -1,0 +1,17 @@
+{
+  "tehtavat_tiedosto": "data/tasks/tehtavat.txt.enc",
+  "tila_tiedosto": "configs/tila.json",
+  "results_file": "output/results.json",
+  "timeout_seconds": 5,
+  "allowed_commands": ["whoami", "who", "id", "ps", "df", "du", "free", "top",
+    "cat", "grep", "head", "tail", "wc", "sort", "uniq", "ls", "find",
+    "useradd", "adduser", "usermod", "userdel", "passwd",
+    "groupadd", "groupmod", "groupdel", "groups", "getent",
+    "chmod", "chown", "mkdir", "touch",
+    "systemctl", "journalctl", "service",
+    "crontab", "at", "atq", "atrm",
+    "sudo", "visudo", "kill", "tee", "echo", "printf",
+    "sleep", "bash", "sh", "uptime", "hostname",
+    "nice", "renice", "dmesg", "systemd-analyze",
+    "ip", "ping", "ss", "last", "w", "date"]
+}
